@@ -1,5 +1,7 @@
 # Orbital Dawn for XFCE
 
+![Orbital Dawn XFCE desktop](refined.png)
+
 A warm, lightweight retro-futuristic XFCE desktop with an original wallpaper, custom GTK and window theme, orange folder icons, a compact dock, and matching terminal colors.
 
 [Download Orbital Dawn (ZIP)](Orbital-Dawn-XFCE.zip?raw=1)
